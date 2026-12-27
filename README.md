@@ -1,15 +1,16 @@
 # Mini Social Post Application
+A full-stack social media web application where users can create and share posts, interact with other users, and manage their own content.
 
-Full-stack project for a Full Stack Internship Assignment.
+## Live Demo
 
-> **Status:** Initial project structure scaffolded. Application functionality, database collections, and deployment are not yet implemented.
+https://mini-social-post-application-two.vercel.app/
 
 ## Tech Stack
 
 - **Frontend:** React.js with Vite
 - **Backend:** Node.js and Express.js
 - **Database:** MongoDB with Mongoose
-- **Styling:** React Bootstrap and custom CSS (no Tailwind CSS)
+
 
 ## Project Structure
 
@@ -28,7 +29,6 @@ Full-stack project for a Full Stack Internship Assignment.
 │       ├── assets/
 │       ├── components/
 │       ├── context/
-│       ├── layouts/
 │       ├── pages/
 │       ├── services/
 │       ├── styles/
@@ -52,9 +52,3 @@ Full-stack project for a Full Stack Internship Assignment.
         └── server.js
 ```
 
-## Setup (After Approval)
-
-Dependencies and environment variables will be configured in each folder independently:
-
-- **Frontend:** `frontend/` (`npm install`, then `npm run dev`)
-- **Backend:** `backend/` (`npm install`, then `npm run dev`)
